@@ -3,7 +3,7 @@ const numbersSum =
   numbers[0] + numbers[1] + numbers[2] + numbers[3] + numbers[4];
 const numberAvg = numbersSum / numbers.length;
 console.log(
-  `ეს არის ჯამი ${numbersSum} ეს არის არითმეტიკული საშუალო ${numberAvg}`
+  `ეს არის ჯამი ${numbersSum} ეს არის არითმეტიკული საშუალო ${numberAvg}\n`
 );
 
 // ეს არის დავალების პირველი ეტაპი //
@@ -16,7 +16,28 @@ const mobilePhone = {
   ],
 };
 console.log(
-  `${mobilePhone.productName} with ${mobilePhone.memory} memory is available at ${mobilePhone.isAvailableAt}`
+  `${mobilePhone.productName} with ${mobilePhone.memory} memory is available at ${mobilePhone.isAvailableAt} \n`
 );
 
 // დავალების მეორე ეტაპი //
+
+const books = [
+  {
+    title: "იდიოტი",
+    author: "დოსტოევსკი",
+    yearPublished: 1890,
+  },
+  {
+    title: "იდიოტი",
+    author: "დოსტოევსკი",
+    yearPublished: 1890,
+  },
+  {
+    title: "იდიოტი",
+    author: "დოსტოევსკი",
+    yearPublished: 1890,
+  },
+];
+console.log(books);
+
+// დავალების მესამე ეტაპი //
